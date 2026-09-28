@@ -1,0 +1,9 @@
+project: savantenvs/environs
+target: fuzz-read-buggy-mhh-run-1
+
+# origin: https://app.mayhem.security/mayhemheroes/environs/fuzz-read/1
+
+cmds:
+  - cmd: /mayhem/fuzz-read
+    libfuzzer: true
+    timeout: 12
